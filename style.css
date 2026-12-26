@@ -9,11 +9,17 @@ body {
 
     overflow: hidden;
 
-    background-color: rgb(255, 229, 209);
-
     position: relative;
 
-    padding-top: 1vh;
+    padding-top: 5vh;
+
+    background-image: url(Assets/Box.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: soft-light;
+
+    background-color: rgb(58, 58, 58);
 }
 
 .Box {
@@ -139,7 +145,7 @@ body {
 }
 
 body:has(.BottomControl:hover) .Box4 img {
-    transform: translateY(15vh);
+    transform: translateY(10vh);
 }
 
 body:has(.BottomControl:hover) .Lid img {
