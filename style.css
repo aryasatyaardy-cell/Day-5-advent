@@ -1,0 +1,159 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    width: 100vw;
+
+    overflow: hidden;
+
+    background-color: rgb(255, 229, 209);
+
+    position: relative;
+
+    padding-top: 1vh;
+}
+
+.Box {
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100vw;
+    height: 100vh;
+
+    margin: 0;
+}
+
+
+.RightControl,
+.LeftControl {
+    height: 85vh;
+    width: 30vw;
+    z-index: 6;
+
+    align-self: right;
+}
+
+.RightControl h1,
+.LeftControl h1 {
+    opacity: 0;
+}
+
+.BottomControl {
+    width: 60vw;
+
+
+    padding: 7vh;
+    margin: 0;
+
+    z-index: 6;
+}
+
+.BottomControl h1 {
+    margin: 0;
+
+    opacity: 0;
+}
+
+.InvisibleLid img {
+    height: 85vh;
+    border-radius: 3vh;
+
+    opacity: 0;
+}
+
+.InvisibleLid {
+    z-index: 6;
+}
+
+.Lid {
+    z-index: 5;
+
+    position: absolute;
+}
+
+.Lid img {
+    height: 85vh;
+    border-radius: 3vh;
+
+    transition: ease 0.5s;
+}
+
+.Box1 {
+    z-index: 4;
+    position: absolute;
+}
+
+.Box2 {
+    z-index: 3;
+    position: absolute;
+}
+
+.Box3 {
+    z-index: 2;
+    position: absolute;
+}
+
+.Box4 {
+    z-index: 1;
+    position: absolute;
+}
+
+.Box1 img,
+.Box4 img {
+    height: 85vh;
+    border-radius: 3vh;
+
+    transition: ease 0.5s;
+}
+
+.Box2 img {
+    height: 50vh;
+    border-radius: 3vh;
+
+    transition: ease 0.5s;
+}
+
+.Box3 img {
+    height: 70vh;
+    border-radius: 3vh;
+    transition: 0.5s ease;
+}
+
+.InvisibleLid:hover~.Lid img {
+    transform: translateY(60vh);
+}
+
+.RightControl:hover~.Box2 img {
+    transform: translateX(50vh);
+}
+
+.LeftControl:hover~.Box3 img {
+    transform: translateX(-40vh);
+}
+
+body:has(.BottomControl:hover) .Box4 img {
+    transform: translateY(15vh);
+}
+
+body:has(.BottomControl:hover) .Lid img {
+    transform: translateY(-20vh);
+}
+
+body:has(.BottomControl:hover) .Box1 img {
+    transform: translateY(-20vh);
+}
+
+body:has(.BottomControl:hover) .Box2 img {
+    transform: translateY(-20vh);
+}
+
+body:has(.BottomControl:hover) .Box3 img {
+    transform: translateY(-20vh);
+}
