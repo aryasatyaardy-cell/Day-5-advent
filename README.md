@@ -5,4 +5,4 @@ It's just our old memories made completely with CSS and HTML without JS!
 
 Hover your mouse around to open up the boxes!
 
-<img width="1920" height="1112" alt="image" src="https://github.com/user-attachments/assets/84c0c7d4-c846-44d6-a66e-f37312a71997" />
+<img width="1920" height="1200" alt="Screenshot from 2026-12-26 12-59-59" src="https://github.com/user-attachments/assets/6c011728-030a-49bf-ae12-053ca38e98a3" />
